@@ -26,8 +26,8 @@ P. S: Language that used in this site is Persian.
 if you need username and password for login use this:
 
 ```
-username : reza
-password : Reza2000
+username : amir
+password : amir2000
 ```
 
 Enjoy...
