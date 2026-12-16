@@ -14,15 +14,14 @@ P. S: Language that used in this site is Persian.
 ## How to run 🚀
 
 1. Install Node.js, python3, pip3, virtualenv in your system.
-2. Download [Frontend](https://quera.ir/qbox/download/w5FDDhTEQe/djang_front-master.zip) folder
-3. Install all requirements from frontend folder using `npm install`
-4. Run frontend `npm start`
-5. Clone the project `git clone https://github.com/ruasoft/Volunteering_Charity_Site.git`
-6. Create a virtualenv named venv using `virtualenv -p python3 venv`
-7. Connect to virtualenv using `source venv/bin/activate`
-8. From the project folder, install packages using `pip install -r requirements.txt`
-9. Run backend usuing`python manage.py runserver`
-10. Go to [localhost:3000](localhost:3000)
+2. Install all requirements from frontend folder using `npm install`
+3. Run frontend `npm start`
+4. Clone the project `git clone https://github.com/ruasoft/Volunteering_Charity_Site.git`
+5. Create a virtualenv named venv using `virtualenv -p python3 venv`
+6. Connect to virtualenv using `source venv/bin/activate`
+7. From the project folder, install packages using `pip install -r requirements.txt`
+8. Run backend usuing`python manage.py runserver`
+9. Go to [localhost:3000](localhost:3000)
 
 if you need username and password for login use this:
 
